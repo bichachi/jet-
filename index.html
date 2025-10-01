@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stratosphere Shine | Jet Detailing Specialists</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <nav class="nav">
+      <div class="logo">Stratosphere Shine</div>
+      <a class="cta" href="#booking">Book Detailing</a>
+    </nav>
+    <div class="hero__content">
+      <h1>Premium Jet Detailing Crafted for the Clouds</h1>
+      <p>Elevate every flight with meticulous exterior and interior detailing delivered by aviation-certified specialists.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#packages">Explore Packages</a>
+        <a class="btn btn--secondary" href="#booking">Schedule Service</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="packages">
+      <div class="section__intro">
+        <h2>Signature Detailing Packages</h2>
+        <p>Each package is engineered around FAA-compliant products, hangar-safe processes, and the unique needs of business aviation.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Silver Ascend</h3>
+          <p class="card__price">$1,150</p>
+          <ul>
+            <li>Exterior foam wash &amp; decontamination</li>
+            <li>Drying with aviation-grade microfiber</li>
+            <li>Brightwork spot polishing</li>
+            <li>Cabin sanitization and vacuum</li>
+          </ul>
+          <a class="btn btn--ghost" href="#booking">Choose Silver</a>
+        </article>
+        <article class="card card--featured">
+          <h3>Platinum Flightdeck</h3>
+          <p class="card__price">$2,450</p>
+          <ul>
+            <li>Complete exterior polish &amp; sealant</li>
+            <li>Engine nacelle deep clean</li>
+            <li>Leather hydration &amp; stain treatment</li>
+            <li>Cockpit glass anti-glare coating</li>
+          </ul>
+          <a class="btn btn--primary" href="#booking">Most Popular</a>
+        </article>
+        <article class="card">
+          <h3>Elite Hangar Concierge</h3>
+          <p class="card__price">$4,800</p>
+          <ul>
+            <li>Full surface correction &amp; graphene protectant</li>
+            <li>Interior ozone purification &amp; detailing</li>
+            <li>Brightwork restoration &amp; anti-corrosion</li>
+            <li>On-board amenity restocking</li>
+          </ul>
+          <a class="btn btn--ghost" href="#booking">Choose Elite</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="why-us">
+      <div class="section__intro">
+        <h2>Why Owners Choose Stratosphere Shine</h2>
+        <p>We fuse luxury detailing with aviation maintenance discipline to protect paint systems, interior finishes, and mission readiness.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>Certified Technicians</h3>
+          <p>Our detailing crew is NATA Safety 1st certified and trained alongside maintenance teams for coordinated service visits.</p>
+        </div>
+        <div class="feature">
+          <h3>Mobile Hangar Service</h3>
+          <p>We dispatch to your preferred FBO or private hangar within 300 NM with self-contained power, water, and filtration.</p>
+        </div>
+        <div class="feature">
+          <h3>Protective Chemistry</h3>
+          <p>We select ceramic, graphene, and interior protectants engineered for aircraft substrates and proven in flight operations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section__intro">
+        <h2>Detailing Flight Plan</h2>
+        <p>From wheels down to cabin handover, our process keeps your aircraft immaculate and ready for passengers.</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="timeline__step">1</span>
+          <div>
+            <h3>Arrival &amp; Inspection</h3>
+            <p>We conduct a detailed walk-around with your crew, documenting paint condition, brightwork, and interior requests.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline__step">2</span>
+          <div>
+            <h3>Exterior Rejuvenation</h3>
+            <p>Foam wash, decontamination, polishing, and protectant application restore luster while respecting aircraft systems.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline__step">3</span>
+          <div>
+            <h3>Cabin Detailing</h3>
+            <p>Leather, textiles, stone, and brightwork receive tailored care with hypoallergenic, aviation-approved chemistry.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline__step">4</span>
+          <div>
+            <h3>Final QA &amp; Departure Brief</h3>
+            <p>We review every checklist item with your chief pilot, leaving the aircraft hangar-ready and passenger perfect.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section section--dark" id="booking">
+      <div class="section__intro section__intro--center">
+        <h2>Schedule Your Detailing</h2>
+        <p>Tell us about your aircraft and preferred service window. A concierge will confirm hangar logistics within one business hour.</p>
+      </div>
+      <form class="booking-form" aria-label="Jet detailing booking form">
+        <div class="form-grid">
+          <label>
+            Contact Name
+            <input type="text" name="name" placeholder="Captain Jordan Avery" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="operations@flightdept.com" required>
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="+1 (555) 012-3456" required>
+          </label>
+          <label>
+            Aircraft Model
+            <input type="text" name="aircraft" placeholder="Gulfstream G600" required>
+          </label>
+          <label>
+            Preferred Date
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            Preferred Time
+            <input type="time" name="time" required>
+          </label>
+          <label>
+            Hangar or FBO Location
+            <input type="text" name="location" placeholder="Signature Flight Support - KTEB" required>
+          </label>
+          <label>
+            Detailing Package
+            <select name="package" required>
+              <option value="" disabled selected>Select a package</option>
+              <option value="silver">Silver Ascend</option>
+              <option value="platinum">Platinum Flightdeck</option>
+              <option value="elite">Elite Hangar Concierge</option>
+            </select>
+          </label>
+        </div>
+        <label class="booking-form__notes">
+          Additional Notes
+          <textarea name="notes" rows="4" placeholder="Request anti-icing boot conditioning and espresso bar restock."></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Submit Booking Request</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Stratosphere Shine</h3>
+      <p>FAA-compliant luxury jet detailing based in Teterboro, serving North American flight departments.</p>
+    </div>
+    <div>
+      <p><strong>Operations:</strong> +1 (555) 987-6543</p>
+      <p><strong>Email:</strong> concierge@stratosphereshine.aero</p>
+    </div>
+    <div class="footer__fineprint">
+      <p>&copy; <span id="year"></span> Stratosphere Shine. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html> 
